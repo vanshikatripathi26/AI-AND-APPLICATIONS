@@ -1,4 +1,4 @@
-Prompt Engineering Exercises: 
+Prompt Engineering Exercises:
 
 1. Basic prompt writing
 Question: Create two prompts about "Electricity", one vague and one clear and specific. Compare the responses and explain which gave a better answer and why.
@@ -144,4 +144,3 @@ Expected outcome: A structured plan with labelled estimates and requests for roo
 Prompt v3 (the limits below are sample values; replace them with real survey data)
 Add these constraints: usable roof areas are 150, 120, 100 and 80 m² after reserved space; extra roof load must stay under 20 kg/m²; trees up to 8 m shade part of one building; keep 1 m maintenance corridors; target payback is 4 years or less. Deliver: a per-building table (area, kWp, kWh, cost, payback), 3 scenarios (maximum energy, least cost, balanced), a regulatory checklist, a bill of materials, an operation and maintenance plan, a milestone timeline and acceptance criteria. Say clearly if any target cannot be met.
 Expected outcome: Comparable scenarios and an actionable plan, with a warning if the payback target is unrealistic. Check tariffs, prices, net-metering rules and roof strength with local sources and a qualified engineer.
-
